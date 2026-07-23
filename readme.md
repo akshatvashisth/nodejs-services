@@ -1,1 +1,1 @@
-this is our node js microservice
+This project is a microservices-based backend system built with Node.js, Express, TypeScript, and Docker. It includes an API gateway and separate services for identity, posts, media, and search, with authentication, routing, and event-driven communication between services.
